@@ -1,0 +1,50 @@
+# Compiled executables
+*.exe
+*.out
+*.app
+
+# Object files
+*.o
+*.obj
+
+# Debug files
+*.pdb
+*.ilk
+
+# Static and dynamic libraries
+*.lib
+*.dll
+*.so
+*.dylib
+*.a
+
+# Temporary files
+*.tmp
+*.temp
+temp_*
+
+# IDE specific files
+.vscode/
+.vs/
+*.vcxproj*
+*.sln
+*.suo
+*.user
+
+# OS specific files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Build directories
+build/
+cmake-build-*/
+
+# Test executables
+test_*
+demo
+demo_debug
+
+# Backup files
+*.bak
+*~
