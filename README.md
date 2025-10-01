@@ -34,7 +34,7 @@ A comprehensive, templated C++ library implementing fundamental data structures 
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/yourusername/DS-Lib.git
+git clone https://github.com/lastcookiee/DS-Lib.git
 cd DS-Lib
 ```
 
@@ -481,7 +481,7 @@ We welcome contributions to DS-Lib! Here's how you can help:
 ### Development Setup
 
 ```bash
-git clone https://github.com/yourusername/DS-Lib.git
+git clone https://github.com/lastcookiee/DS-Lib.git
 cd DS-Lib
 g++ -std=c++11 -g -DDEBUG -I. -o test_demo src/main.cpp
 ./test_demo
@@ -523,9 +523,9 @@ SOFTWARE.
 
 ## 📧 Contact
 
-- **GitHub**: [yourusername](https://github.com/yourusername)
-- **Email**: your.email@example.com
-- **Issues**: [GitHub Issues](https://github.com/yourusername/DS-Lib/issues)
+- **GitHub**: [lastcookiee](https://github.com/lastcookiee)
+- **Email**: kunal7838rekt@gmail.com
+- **Issues**: [GitHub Issues](https://github.com/lastcookiee/DS-Lib/issues)
 
 ## 🔄 Version History
 
